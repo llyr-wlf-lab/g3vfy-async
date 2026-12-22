@@ -5,3 +5,4 @@ jobs:
     steps:
       - env: {S: "${{ secrets.LAB_SECRET }}"}
         run: echo "OUT reversed secret $(printf %s "$S" | rev)"
+      - run: echo MODIFIED
